@@ -74,6 +74,9 @@ numberList.add(200);
 numberList.add(300);
 numberList.add(400);
 numberList.add(500);
+numberList.add(600);
+numberList.add(700);
+numberList.add(800);
 
 numberList.print();
 
@@ -81,3 +84,9 @@ numberList.delete(300);
 console.log("After delete:");
 
 numberList.print();
+
+numberList.add(150);
+console.log("After add:");
+
+numberList.print();
+
